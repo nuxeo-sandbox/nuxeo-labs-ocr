@@ -4,7 +4,7 @@
   <parent>
     <groupId>nuxeo.labs.ocr</groupId>
     <artifactId>nuxeo-labs-ocr-parent</artifactId>
-    <version>2025.1.0-SNAPSHOT</version>
+    <version>2025.2.0-SNAPSHOT</version>
   </parent>
   <artifactId>nuxeo-labs-ocr-core</artifactId>
   <name>Nuxeo Labs OCR - Core</name>

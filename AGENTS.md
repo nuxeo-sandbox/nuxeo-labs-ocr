@@ -6,7 +6,7 @@ Standard Nuxeo plugin conventions apply. Notes below are repo-specific only. Use
 
 `docs-how-it-works/` holds the diagrams of the OCR flow (ways in, checks, chunk loop, limits): SVG and PNG built by `src/build.py` (Python 3, `rsvg-convert`), a `README.md` for GitHub and an HTML page. Keep them in sync too: update the `src/d*.py` file when a way in, a check, a limit, an HTTP status or a default value changes, then run `python3 docs-how-it-works/src/build.py` and commit the regenerated files. The main README shows `png/01-ways-in.png`.
 
-Parent: `org.nuxeo:nuxeo-parent:2025.24`. Target platform: `2025.16` (the package refuses older servers: the audit contribution needs the `routes` point of 2025.16). Project version: `2025.1.0-SNAPSHOT`. Nothing released yet. Existing code uses `@since 2025.1`; new public API uses the `@since` of the current `<version>` in the parent POM (not the parent's `2025.24`). After each release, bump this line to the new snapshot.
+Parent: `org.nuxeo:nuxeo-parent:2025.24`. Target platform: `2025.16` (the package refuses older servers: the audit contribution needs the `routes` point of 2025.16). Project version: `2025.2.0-SNAPSHOT`. Last release: `2025.1.0`. Existing code uses `@since 2025.1`; new public API uses the `@since` of the current `<version>` in the parent POM (not the parent's `2025.24`). After each release, bump this line to the new snapshot.
 
 ## Modules
 
