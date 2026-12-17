@@ -95,13 +95,15 @@ Everything runs locally, inside the Nuxeo container: no document leaves the serv
 Add this to the Dockerfile that builds your Nuxeo image:
 
 ```dockerfile
-# Languages to install, in addition to English (always installed with Tesseract)
-ARG OCR_LANGS="fra"
+FROM . . . your Nuxeo image . . .
 
 # Be root
 USER 0
 
 . . . other install . . .
+
+# Languages to install, in addition to English (always installed with Tesseract)
+ARG OCR_LANGS="fra"
 
 # Install Tesseract
 RUN dnf -y install tesseract $(for lang in ${OCR_LANGS}; do echo "tesseract-langpack-${lang}"; done) \
@@ -112,6 +114,9 @@ RUN dnf -y install tesseract $(for lang in ${OCR_LANGS}; do echo "tesseract-lang
 # Back to user
 USER 900
 ```
+
+> [!WARNING]
+> Declare `ARG OCR_LANGS` **after** `FROM`. An `ARG` declared before `FROM` is empty in the `RUN` lines: only English is installed, and the OCRs fail with `OCR language(s) not installed: [fra]`.
 
 Then install the plugin as any other Marketplace package (typically as a dependency of your Studio project).
 
