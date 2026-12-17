@@ -1,16 +1,11 @@
 # Nuxeo Labs OCR
 
-> [!WARNING]
-> This is **work in progress**. It will be forked to [Nuxeo Presales Sandboxes](https://github.com/nuxeo-sandbox) once ready.
->
-> Do not use as is for now.
-
 A Nuxeo LTS 2025 plugin (2025.16 or later) that adds OCR to Nuxeo, using an external tool ([Tesseract](https://tesseractocr.org) by default): extract the text from scanned PDFs or images, on demand or automatically.
 
 > [!IMPORTANT]
 > This is a **Nuxeo Presales Sandbox plugin**: it is not part of the Nuxeo Platform and it is **not
 > supported**. If you need the feature, **we strongly recommend that a Nuxeo Partner forks the code
-> and takes ownership** (tuning, maintenance, support).x
+> and takes ownership** (tuning, maintenance, support).
 
 ## TL;DR
 
